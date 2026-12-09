@@ -27,5 +27,12 @@ When asked to sync the resume in the portfolio:
 
 ## Rules
 - The resume file in `~/Documents` is the source of truth. Don't make up or embellish content.
-- Read files outside the project only; never modify them.
+- **Strict mirror: drop anything that isn't in the resume file.** If resume content on the site
+  (a role, bullet, metric, skill, tag, tech-stack item, section, certification, project highlight)
+  is not in the resume file, remove it, even if it was true or added earlier. Don't keep it
+  "because it's still accurate".
+  - Applies to: all of `resume.html`, plus the hero subtitle/tagline and Technical Skills in `index.html`.
+  - Does not apply to site-only parts: navigation, GitHub Projects cards, contact links, footer, styling.
+  - When a whole section would be emptied, list it in the change list and confirm before deleting it.
+- Files outside the project (e.g. `~/Documents`) are read-only: never modify them.
 - Never commit or push unless asked.
