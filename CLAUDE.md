@@ -36,3 +36,6 @@ When asked to sync the resume in the portfolio:
   - When a whole section would be emptied, list it in the change list and confirm before deleting it.
 - Files outside the project (e.g. `~/Documents`) are read-only: never modify them.
 - Never commit or push unless asked.
+- Commit messages are straightforward: one short imperative subject line saying what changed
+  (e.g. `Sync resume with latest PDF`). Add a body only if the why isn't obvious, and keep it
+  to one or two plain lines. No filler or long lists.
