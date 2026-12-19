@@ -1,0 +1,22 @@
+# <type>(<scope>): <subject> (max 50 chars)
+# |<----  Using a Maximum Of 50 Characters  ---->|
+
+# Explain *what* and *why* (not *how*). Wrap at 72 characters.
+# |<----   Try To Limit Each Line to a Maximum Of 72 Characters   ---->|
+
+# Footer: Reference issues, PRs, or breaking changes (e.g., Fixes #123)
+# BREAKING CHANGE: <description>
+
+# --- Commit Types ---
+# feat:     A new feature
+# fix:      A bug fix
+# refactor: A code change that neither fixes a bug nor adds a feature
+# docs:     Documentation only changes
+# test:     Adding missing tests or correcting existing tests
+# chore:    Changes to build process, dependencies, or auxiliary tools
+#
+# --- Rules ---
+# 1. Separate subject from body with a blank line
+# 2. Use the imperative mood in the subject line (e.g., "add" not "added")
+# 3. Do not capitalize the first letter of the subject
+# 4. Do not end the subject line with a period
